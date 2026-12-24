@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | HENNZ Civil Engineering</title>
+<style>
+:root{--navy:#103b46;--dark:#082d36;--teal:#12aaa2;--mint:#e8f6f3;--ink:#18363c;--muted:#667b7f;--line:#e3ecea;--paper:#f7faf9;--serif:Georgia,serif;--sans:Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:15px/1.65 var(--sans)}
+a{text-decoration:none;color:inherit}
+.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+.topbar{background:var(--dark);color:#d7e7e5;font-size:11px}
+.topbar-in{min-height:34px;display:flex;align-items:center;justify-content:space-between}
+.header{position:sticky;top:0;z-index:10;background:white;border-bottom:1px solid var(--line)}
+.header-in{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:10px}
+.mark{width:42px;height:42px;border:2px solid var(--teal);border-radius:10px;display:grid;place-items:center;color:var(--teal);font-size:21px;font-weight:bold}
+.brand strong{display:block;color:var(--navy);font-size:19px;letter-spacing:.16em}
+.brand small{display:block;color:#60918d;font-size:9px;letter-spacing:.18em;font-weight:bold}
+.nav{display:flex;gap:22px;align-items:center}
+.nav a{font-size:13px;font-weight:bold;color:#415b60}
+.nav a:hover,.nav a.active{color:var(--teal)}
+.nav a.active{border-bottom:2px solid var(--teal);padding-bottom:7px}
+.btn,.header-cta{display:inline-block;padding:12px 19px;background:var(--teal);color:white;border:0;border-radius:4px;font-size:12px;font-weight:bold;cursor:pointer}
+.btn:hover,.header-cta:hover{background:#078e88}
+.menu-btn{display:none;background:white;border:1px solid var(--line);padding:8px 12px;border-radius:4px;font-size:21px;color:var(--navy)}
+.page-hero{padding:72px 0;background:linear-gradient(110deg,rgba(5,48,57,.96),rgba(10,87,91,.78)),url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1800&q=85') center/cover;color:white}
+.crumb{font-size:11px;color:#a5d9d3}
+.crumb a{color:white}
+.page-hero h1{font:600 clamp(38px,5vw,58px)/1.12 var(--serif);margin:15px 0 10px}
+.page-hero p{max-width:650px;color:#dcebe8;font-size:14px;margin:0}
+.section{padding:76px 0}
+.soft{background:var(--paper)}
+.section h2{font:600 clamp(30px,4vw,43px)/1.17 var(--serif);color:var(--navy);margin:11px 0}
+.lead{font-size:14px;color:var(--muted);line-height:1.9}
+.section-head{max-width:690px;margin-bottom:33px}
+.center{text-align:center;margin-inline:auto}
+.center .lead{margin-inline:auto}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.photo{min-height:370px;background:center/cover no-repeat;border-radius:5px}
+.btn{display:inline-block}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.project{height:290px;position:relative;overflow:hidden;border-radius:5px}
+.project img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.project:hover img{transform:scale(1.05)}
+.project:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#05242be6)}
+.caption{position:absolute;z-index:1;left:18px;bottom:17px;color:white}
+.caption small{color:#81e0d5;font-size:9px;letter-spacing:.15em;text-transform:uppercase}
+.caption h3{font:600 21px var(--serif);margin:5px 0}
+.notice{font-size:10px;color:#829396;line-height:1.6;margin-top:13px}
+.footer{padding:24px 0;background:#052a32;color:#b7cecb;font-size:10px}
+.footer-in{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.footer strong{color:white;letter-spacing:.15em}
+.footer-links{display:flex;gap:14px;flex-wrap:wrap}
+.footer a{color:#72d9cf}
+@media(max-width:900px){.gallery{grid-template-columns:1fr 1fr}.two-col{gap:28px}}
+@media(max-width:700px){
+.wrap{width:calc(100% - 32px)}
+.topbar-in{justify-content:center}
+.topbar-in span:last-child{display:none}
+.header-in{height:68px}
+.menu-btn{display:block}
+.header-cta{display:none}
+.nav{display:none;position:absolute;top:68px;left:0;right:0;background:white;padding:12px 22px;box-shadow:0 14px 25px #082d3614;flex-direction:column;align-items:stretch;gap:0}
+.nav.open{display:flex}
+.nav a{padding:12px 0;border-bottom:1px solid var(--line)}
+.nav a.active{border:0}
+.page-hero{padding:56px 0}
+.section{padding:60px 0}
+.two-col{grid-template-columns:1fr}
+.gallery{grid-template-columns:1fr}
+.project{height:260px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+<div class="wrap topbar-in">
+<span>HENNZ CIVIL ENGINEERING</span>
+<span>Thoughtful planning · Practical engineering · Built to last</span>
+</div>
+</div>
+
+<header class="header">
+<div class="wrap header-in">
+<a class="brand" href="index.html">
+<span class="mark">H</span>
+<span><strong>HENNZ</strong><small>CIVIL ENGINEERING</small></span>
+</a>
+
+<nav class="nav">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="projects.html" class="active">Projects</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<a class="header-cta" href="contact.html">Discuss a project ↗</a>
+<button class="menu-btn" type="button" aria-expanded="false">☰</button>
+</div>
+</header>
+
+<main>
+<section class="page-hero">
+<div class="wrap">
+<div class="crumb"><a href="index.html">Home</a> / Projects</div>
+<h1>Project gallery</h1>
+<p>A place to showcase HENNZ's completed work, current projects and engineering experience.</p>
+</div>
+</section>
+
+<section class="section">
+<div class="wrap">
+<div class="section-head center">
+<span class="kicker">Selected work</span>
+<h2>Ideas shaped into places.</h2>
+<p class="lead">Replace these sample images with real photographs of projects completed or delivered by HENNZ.</p>
+</div>
+
+<div class="gallery">
+<article class="project">
+<img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=85" alt="Example construction site">
+<div class="caption"><small>Sample gallery image</small><h3>Building construction</h3></div>
+</article>
+
+<article class="project">
+<img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=900&q=85" alt="Example modern structure">
+<div class="caption"><small>Sample gallery image</small><h3>Modern structures</h3></div>
+</article>
+
+<article class="project">
+<img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=85" alt="Example city buildings">
+<div class="caption"><small>Sample gallery image</small><h3>Built environment</h3></div>
+</article>
+</div>
+
+<p class="notice">These are stock photographs, not confirmed HENNZ projects. Add each real project's name, location, scope and photographs only after the company approves them for publication.</p>
+</div>
+</section>
+
+<section class="section soft">
+<div class="wrap two-col">
+<div>
+<span class="kicker">Show your work</span>
+<h2>Make every project tell its story.</h2>
+<p class="lead">For each project, add a short description, type of work, location where appropriate, and photographs the company has permission to share. Do not publish private client or site information without approval.</p>
+<a class="btn" href="contact.html">Ask about a project →</a>
+</div>
+
+<div class="photo" style="background-image:url('https://images.unsplash.com/photo-1541976590-713941681591?auto=format&fit=crop&w=1100&q=85')"></div>
+</div>
+</section>
+</main>
+
+<footer class="footer">
+<div class="wrap footer-in">
+<span><strong>HENNZ</strong> &nbsp; Civil Engineering</span>
+<span>© <span data-year></span> HENNZ. All rights reserved.</span>
+<div class="footer-links">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="projects.html">Projects</a>
+<a href="contact.html">Contact</a>
+</div>
+</div>
+</footer>
+
+<script>
+const menuButton=document.querySelector('.menu-btn');
+const navigation=document.querySelector('.nav');
+
+if(menuButton&&navigation){
+  menuButton.addEventListener('click',()=>{
+    const opened=navigation.classList.toggle('open');
+    menuButton.setAttribute('aria-expanded',String(opened));
+  });
+
+  navigation.querySelectorAll('a').forEach(link=>{
+    link.addEventListener('click',()=>{
+      navigation.classList.remove('open');
+      menuButton.setAttribute('aria-expanded','false');
+    });
+  });
+}
+
+const year=document.querySelector('[data-year]');
+if(year) year.textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
