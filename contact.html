@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | HENNZ Civil Engineering</title>
+
+<style>
+:root{--navy:#103b46;--dark:#082d36;--teal:#12aaa2;--mint:#e8f6f3;--ink:#18363c;--muted:#667b7f;--line:#e3ecea;--paper:#f7faf9;--serif:Georgia,serif;--sans:Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:15px/1.65 var(--sans)}
+a{text-decoration:none;color:inherit}
+.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+.topbar{background:var(--dark);color:#d7e7e5;font-size:11px}
+.topbar-in{min-height:34px;display:flex;align-items:center;justify-content:space-between}
+.header{position:sticky;top:0;z-index:10;background:white;border-bottom:1px solid var(--line)}
+.header-in{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:10px}
+.mark{width:42px;height:42px;border:2px solid var(--teal);border-radius:10px;display:grid;place-items:center;color:var(--teal);font-size:21px;font-weight:bold}
+.brand strong{display:block;color:var(--navy);font-size:19px;letter-spacing:.16em}
+.brand small{display:block;color:#60918d;font-size:9px;letter-spacing:.18em;font-weight:bold}
+.nav{display:flex;gap:22px;align-items:center}
+.nav a{font-size:13px;font-weight:bold;color:#415b60}
+.nav a:hover,.nav a.active{color:var(--teal)}
+.nav a.active{border-bottom:2px solid var(--teal);padding-bottom:7px}
+.btn,.header-cta{display:inline-block;padding:12px 19px;background:var(--teal);color:white;border:0;border-radius:4px;font-size:12px;font-weight:bold;cursor:pointer}
+.btn:hover,.header-cta:hover{background:#078e88}
+.menu-btn{display:none;background:white;border:1px solid var(--line);padding:8px 12px;border-radius:4px;font-size:21px;color:var(--navy)}
+.page-hero{padding:72px 0;background:linear-gradient(110deg,rgba(5,48,57,.96),rgba(10,87,91,.78)),url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1800&q=85') center/cover;color:white}
+.crumb{font-size:11px;color:#a5d9d3}
+.crumb a{color:white}
+.page-hero h1{font:600 clamp(38px,5vw,58px)/1.12 var(--serif);margin:15px 0 10px}
+.page-hero p{max-width:650px;color:#dcebe8;font-size:14px;margin:0}
+.section{padding:76px 0}
+.soft{background:var(--paper)}
+.section h2{font:600 clamp(30px,4vw,43px)/1.17 var(--serif);color:var(--navy);margin:11px 0}
+.lead{font-size:14px;color:var(--muted);line-height:1.9}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.contact-list{display:grid;gap:15px;margin-top:23px}
+.contact-line{display:flex;gap:12px;align-items:center;color:#536b6e;font-size:12px}
+.contact-icon{width:40px;height:40px;display:grid;place-items:center;border-radius:50%;background:var(--mint);color:#078f89;font-size:17px}
+.form{padding:27px;background:white;border:1px solid var(--line);box-shadow:0 14px 35px #123b460a;border-radius:5px}
+.form h3{font:600 25px var(--serif);color:var(--navy);margin:0 0 18px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.field{margin-bottom:13px}
+.field label{display:block;margin-bottom:6px;font-size:11px;font-weight:bold;color:#486064}
+.field input,.field select,.field textarea{width:100%;padding:12px;border:1px solid #dce7e5;border-radius:3px;background:#fbfdfc;font-size:12px}
+.field textarea{min-height:105px;resize:vertical}
+.status{font-size:11px;color:#087e77;min-height:18px}
+.hint{font-size:10px;color:#829396;line-height:1.6}
+.footer{padding:24px 0;background:#052a32;color:#b7cecb;font-size:10px}
+.footer-in{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.footer strong{color:white;letter-spacing:.15em}
+.footer-links{display:flex;gap:14px;flex-wrap:wrap}
+.footer a{color:#72d9cf}
+@media(max-width:900px){.two-col{gap:28px}}
+@media(max-width:700px){
+.wrap{width:calc(100% - 32px)}
+.topbar-in{justify-content:center}
+.topbar-in span:last-child{display:none}
+.header-in{height:68px}
+.menu-btn{display:block}
+.header-cta{display:none}
+.nav{display:none;position:absolute;top:68px;left:0;right:0;background:white;padding:12px 22px;box-shadow:0 14px 25px #082d3614;flex-direction:column;align-items:stretch;gap:0}
+.nav.open{display:flex}
+.nav a{padding:12px 0;border-bottom:1px solid var(--line)}
+.nav a.active{border:0}
+.page-hero{padding:56px 0}
+.section{padding:60px 0}
+.two-col{grid-template-columns:1fr}
+.form-row{grid-template-columns:1fr}
+.form{padding:22px 17px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+<div class="wrap topbar-in">
+<span>HENNZ CIVIL ENGINEERING</span>
+<span>Thoughtful planning · Practical engineering · Built to last</span>
+</div>
+</div>
+
+<header class="header">
+<div class="wrap header-in">
+<a class="brand" href="index.html">
+<span class="mark">H</span>
+<span><strong>HENNZ</strong><small>CIVIL ENGINEERING</small></span>
+</a>
+
+<nav class="nav">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="projects.html">Projects</a>
+<a href="contact.html" class="active">Contact</a>
+</nav>
+
+<a class="header-cta" href="contact.html">Discuss a project ↗</a>
+<button class="menu-btn" type="button" aria-expanded="false">☰</button>
+</div>
+</header>
+
+<main>
+<section class="page-hero">
+<div class="wrap">
+<div class="crumb"><a href="index.html">Home</a> / Contact</div>
+<h1>Let's discuss your project.</h1>
+<p>Contact HENNZ with your questions, project ideas or requests for further information.</p>
+</div>
+</section>
+
+<section class="section soft">
+<div class="wrap two-col">
+
+<div>
+<span class="kicker">Get in touch</span>
+<h2>Start with a conversation.</h2>
+<p class="lead">Use the details below to reach the company. Replace every placeholder with HENNZ's verified business contact information before publishing.</p>
+
+<div class="contact-list">
+<div class="contact-line">
+<span class="contact-icon">☎</span>
+<span><strong>Phone</strong><br>[Add HENNZ phone number]</span>
+</div>
+
+<div class="contact-line">
+<span class="contact-icon">✉</span>
+<span><strong>Email</strong><br>[Add HENNZ email address]</span>
+</div>
+
+<div class="contact-line">
+<span class="contact-icon">⌖</span>
+<span><strong>Location</strong><br>[Add business location, Rwanda]</span>
+</div>
+
+<div class="contact-line">
+<span class="contact-icon">◷</span>
+<span><strong>Business hours</strong><br>[Add working days and hours]</span>
+</div>
+</div>
+</div>
+
+<form class="form" id="inquiryForm">
+<h3>Send a project enquiry</h3>
+
+<div class="form-row">
+<div class="field">
+<label for="name">Your name *</label>
+<input id="name" name="name" type="text" placeholder="Full name" required>
+</div>
+
+<div class="field">
+<label for="phone">Phone number *</label>
+<input id="phone" name="phone" type="tel" placeholder="Phone number" required>
+</div>
+</div>
+
+<div class="field">
+<label for="email">Email address</label>
+<input id="email" name="email" type="email" placeholder="name@example.com">
+</div>
+
+<div class="field">
+<label for="project">Project type *</label>
+<select id="project" name="project" required>
+<option value="">Select a project type</option>
+<option>Building construction</option>
+<option>Structural engineering</option>
+<option>Roads or infrastructure</option>
+<option>Site assessment</option>
+<option>Other enquiry</option>
+</select>
+</div>
+
+<div class="field">
+<label for="message">How can HENNZ help? *</label>
+<textarea id="message" name="message" placeholder="Describe your project or question..." required></textarea>
+</div>
+
+<button class="btn" type="submit">Prepare enquiry →</button>
+
+<p class="hint">
+This form opens the visitor's email application with a prepared message.
+It does not send or store information on the website.
+Add HENNZ's real email in the JavaScript below.
+</p>
+
+<p class="status" id="formStatus" role="status" aria-live="polite"></p>
+</form>
+
+</div>
+</section>
+</main>
+
+<footer class="footer">
+<div class="wrap footer-in">
+<span><strong>HENNZ</strong> &nbsp; Civil Engineering</span>
+<span>© <span data-year></span> HENNZ. All rights reserved.</span>
+<div class="footer-links">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="projects.html">Projects</a>
+<a href="contact.html">Contact</a>
+</div>
+</div>
+</footer>
+
+<script>
+const menuButton=document.querySelector('.menu-btn');
+const navigation=document.querySelector('.nav');
+
+if(menuButton&&navigation){
+  menuButton.addEventListener('click',()=>{
+    const opened=navigation.classList.toggle('open');
+    menuButton.setAttribute('aria-expanded',String(opened));
+  });
+
+  navigation.querySelectorAll('a').forEach(link=>{
+    link.addEventListener('click',()=>{
+      navigation.classList.remove('open');
+      menuButton.setAttribute('aria-expanded','false');
+    });
+  });
+}
+
+const year=document.querySelector('[data-year]');
+if(year) year.textContent=new Date().getFullYear();
+
+// Replace this with HENNZ's real business email address.
+const form=document.querySelector('#inquiryForm');
+
+if(form){
+  form.addEventListener('submit',event=>{
+    event.preventDefault();
+
+    const companyEmail='PUT-REAL-COMPANY-EMAIL-HERE';
+    const status=document.querySelector('#formStatus');
+
+    if(companyEmail==='PUT-REAL-COMPANY-EMAIL-HERE'){
+      status.textContent="Add HENNZ's real email address in this JavaScript before using the form.";
+      return;
+    }
+
+    const data=new FormData(form);
+    const subject=encodeURIComponent('New project inquiry for HENNZ');
+
+    const body=encodeURIComponent(
+      'Name: '+data.get('name')+'\n'+
+      'Phone: '+data.get('phone')+'\n'+
+      'Email: '+(data.get('email')||'Not provided')+'\n'+
+      'Project: '+data.get('project')+'\n\n'+
+      'Message: '+data.get('message')
+    );
+
+    window.location.href='mailto:'+companyEmail+'?subject='+subject+'&body='+body;
+    status.textContent='Your email app should open with the inquiry prepared.';
+  });
+}
+</script>
+</body>
+</html>
